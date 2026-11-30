@@ -4,7 +4,7 @@ All my leetcode problem solutions
 
 | Total | Easy | Medium | Hard |
 |-------|------|--------|------|
-| 451   | 142  | 250    | 59   |
+| 452   | 142  | 251    | 59   |
 
 LeetCode profile: [Gxlactus](https://leetcode.com/u/gxlactus/)
 
