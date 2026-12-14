@@ -4,12 +4,12 @@ All my leetcode problem solutions
 
 | Total | Easy | Medium | Hard |
 |-------|------|--------|------|
-| 732   | 202  | 427    | 103  |
+| 733   | 202  | 427    | 104  |
 
 | Topic | Solved |
 |-------|--------|
 | 1-D Dynamic Programming | 37 |
-| 2-D Dynamic Programming | 34 |
+| 2-D Dynamic Programming | 35 |
 | Advanced Graphs | 15 |
 | Arrays & Hashing | 150 |
 | Backtracking | 36 |
