@@ -4,14 +4,14 @@ All my leetcode problem solutions
 
 | Total | Easy | Medium | Hard |
 |-------|------|--------|------|
-| 736   | 202  | 429    | 105  |
+| 737   | 203  | 429    | 105  |
 
 | Topic | Solved |
 |-------|--------|
 | 1-D Dynamic Programming | 37 |
 | 2-D Dynamic Programming | 36 |
 | Advanced Graphs | 15 |
-| Arrays & Hashing | 151 |
+| Arrays & Hashing | 152 |
 | Backtracking | 36 |
 | Binary Search | 35 |
 | Bit Manipulation | 15 |
