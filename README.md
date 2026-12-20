@@ -4,7 +4,7 @@ All my leetcode problem solutions
 
 | Total | Easy | Medium | Hard |
 |-------|------|--------|------|
-| 737   | 203  | 429    | 105  |
+| 738   | 203  | 430    | 105  |
 
 | Topic | Solved |
 |-------|--------|
@@ -22,7 +22,7 @@ All my leetcode problem solutions
 | Linked List | 29 |
 | Math & Geometry | 54 |
 | Sliding Window | 33 |
-| Stack | 33 |
+| Stack | 34 |
 | Trees | 66 |
 | Tries | 12 |
 | Two Pointers | 37 |
