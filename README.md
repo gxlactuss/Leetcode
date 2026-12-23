@@ -4,7 +4,7 @@ All my leetcode problem solutions
 
 | Total | Easy | Medium | Hard |
 |-------|------|--------|------|
-| 588   | 183  | 327    | 78   |
+| 589   | 183  | 328    | 78   |
 
 | Topic | Solved |
 |-------|--------|
@@ -14,7 +14,7 @@ All my leetcode problem solutions
 | Arrays & Hashing | 116 |
 | Backtracking | 30 |
 | Binary Search | 25 |
-| Bit Manipulation | 13 |
+| Bit Manipulation | 14 |
 | Graphs | 41 |
 | Greedy | 44 |
 | Heap & Priority Queue | 16 |
