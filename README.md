@@ -4,28 +4,28 @@ All my leetcode problem solutions
 
 | Total | Easy | Medium | Hard |
 |-------|------|--------|------|
-| 741   | 204  | 430    | 107  |
+| 588   | 183  | 327    | 78   |
 
 | Topic | Solved |
 |-------|--------|
-| 1-D Dynamic Programming | 38 |
-| 2-D Dynamic Programming | 37 |
-| Advanced Graphs | 15 |
-| Arrays & Hashing | 152 |
-| Backtracking | 36 |
-| Binary Search | 35 |
-| Bit Manipulation | 15 |
-| Graphs | 59 |
-| Greedy | 47 |
-| Heap & Priority Queue | 22 |
-| Intervals | 21 |
-| Linked List | 29 |
-| Math & Geometry | 54 |
-| Sliding Window | 33 |
-| Stack | 34 |
-| Trees | 66 |
-| Tries | 12 |
-| Two Pointers | 37 |
+| 1-D Dynamic Programming | 28 |
+| 2-D Dynamic Programming | 36 |
+| Advanced Graphs | 13 |
+| Arrays & Hashing | 116 |
+| Backtracking | 30 |
+| Binary Search | 25 |
+| Bit Manipulation | 13 |
+| Graphs | 41 |
+| Greedy | 44 |
+| Heap & Priority Queue | 16 |
+| Intervals | 15 |
+| Linked List | 24 |
+| Math & Geometry | 47 |
+| Sliding Window | 29 |
+| Stack | 30 |
+| Trees | 43 |
+| Tries | 9 |
+| Two Pointers | 30 |
 
 LeetCode profile: [Gxlactus](https://leetcode.com/u/gxlactus/)
 
