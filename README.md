@@ -4,7 +4,7 @@ All my leetcode problem solutions
 
 | Total | Easy | Medium | Hard |
 |-------|------|--------|------|
-| 589   | 183  | 328    | 78   |
+| 590   | 183  | 329    | 78   |
 
 | Topic | Solved |
 |-------|--------|
@@ -20,7 +20,7 @@ All my leetcode problem solutions
 | Heap & Priority Queue | 16 |
 | Intervals | 15 |
 | Linked List | 24 |
-| Math & Geometry | 47 |
+| Math & Geometry | 48 |
 | Sliding Window | 29 |
 | Stack | 30 |
 | Trees | 43 |
