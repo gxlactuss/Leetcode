@@ -4,11 +4,11 @@ All my leetcode problem solutions
 
 | Total | Easy | Medium | Hard |
 |-------|------|--------|------|
-| 599   | 188  | 331    | 80   |
+| 600   | 188  | 331    | 81   |
 
 | Topic | Solved |
 |-------|--------|
-| 1-D Dynamic Programming | 28 |
+| 1-D Dynamic Programming | 29 |
 | 2-D Dynamic Programming | 36 |
 | Advanced Graphs | 14 |
 | Arrays & Hashing | 118 |
